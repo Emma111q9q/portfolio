@@ -1,0 +1,264 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Obaloluwa — Website, UI/UX & Brand Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3F0E8;
+    --paper-2:#EAE5D8;
+    --ink:#16150F;
+    --ink-soft:#4A4838;
+    --moss:#42522F;
+    --moss-deep:#2E3A20;
+    --stone:#D9D2BE;
+    --line:rgba(22,21,15,0.14);
+    --radius-lg:28px;
+    --radius-md:18px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+
+*{box-sizing; margin:0; padding:0;}html{scroll-behavior;}@media (prefers-reduced-motion: reduce){html{scroll-behavior;}*{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}}
+
+body{background(--paper);color(--ink);font-family:'Space Grotesk', sans-serif;line-height:1.5;overflow-x;}
+
+a{color; text-decoration;}img{max-width:100%; display;}::selection{background(--moss); color(--paper);}
+
+{outline:2.5px solid var(--moss);outline-offset:3px;border-radius:4px;}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;}
+
+.eyebrow{font-size:12px;letter-spacing:0.14em;text-transform;font-weight:600;color(--moss-deep);display;align-items;gap:8px;}.eyebrow::before{content:'';width:6px; height:6px;border-radius:50%;background(--moss);display;}
+
+h1,h2,h3{font-family:'Fraunces', serif;font-weight:600;letter-spacing:-0.01em;line-height:1.02;}em{font-style;font-weight:500;color(--moss-deep);}
+
+/* ---------- NAV ---------- */header{position;top:0;z-index:100;background(243,240,232,0.82);backdrop-filter(10px);border-bottom:1px solid var(--line);}.nav{display;align-items;justify-content;padding:20px 32px;max-width:1240px;margin:0 auto;}.logo{display;align-items;gap:10px;font-family:'Fraunces', serif;font-weight:700;font-size:19px;letter-spacing:-0.01em;}.logo .mark{width:30px; height:30px;border-radius:8px;background(--moss-deep);color(--paper);display; align-items; justify-content;font-size:13px;font-weight:700;font-family:'Space Grotesk', sans-serif;transform(-6deg);}nav.links{display;gap:36px;font-size:14px;font-weight:500;}nav.links a{position;padding:4px 0;}nav.links a::after{content:'';position;left:0; bottom:0;width:0%; height:1.5px;background(--moss-deep);transition .3s var(--ease);}nav.links a:hover::after{width:100%;}
+
+.btn{display;align-items;gap:10px;background(--ink);color(--paper);padding:12px 22px;border-radius:999px;font-size:13.5px;font-weight:600;letter-spacing:0.01em;border;cursor;transition .35s var(--ease), background .35s var(--ease);}.btn{background(--moss-deep); transform(-2px);}.btn .arrow{width:20px; height:20px;border-radius:50%;background(--paper);color(--ink);display; align-items; justify-content;font-size:11px;transition .35s var(--ease);}.btn .arrow{transform(45deg);}
+
+.menu-toggle{display;}
+
+/* ---------- HERO ---------- */.hero{padding:64px 0 40px;position;}.hero-grid{display;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items;}.hero-copy h1{font-size(40px, 5.4vw, 68px);margin-top:22px;}.hero-copy .lead{max-width:420px;color(--ink-soft);font-size:15.5px;margin:22px 0 30px;}.hero-visual{position;display;justify-content;}.portrait-frame{position;width(100%, 380px);aspect-ratio:1/1.08;border-radius:999px 999px 40px 40px;background:radial-gradient(120% 120% at 30% 20%, #5b6a45 0%, #2E3A20 55%, #1c2314 100%);display;align-items;justify-content;overflow;box-shadow:0 30px 60px -20px rgba(22,21,15,0.35);}.portrait-frame .initials{font-family:'Fraunces', serif;font-weight:600;font-size(70px, 12vw, 120px);color(243,240,232,0.92);letter-spacing:-0.02em;}.portrait-frame .grain{position; inset:0;background:repeating-linear-gradient(115deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 6px);mix-blend-mode;}.badge-orbit{position;inset:-18px;animation 22s linear infinite;}@keyframes spin{ to{ transform(360deg);} }.badge-orbit svg{ width:100%; height:100%; }.badge-dot{position;bottom:6%;right:2%;width:74px; height:74px;border-radius:50%;background(--paper);border:1px solid var(--line);display; align-items; justify-content;box-shadow:0 12px 24px -10px rgba(22,21,15,0.3);}.badge-dot span{width:9px; height:9px;border-radius:50%;background:#5c7a3f;display;animation 2s ease-in-out infinite;}@keyframes pulse{ 0%,100%{opacity:1;} 50%{opacity:0.35;} }
+
+.feature-strip{margin-top:60px;display;grid-template-columns(4, 1fr);gap:0;border-top:1px solid var(--line);}.feature-strip .feat{padding:26px 22px 0 0;border-right:1px solid var(--line);}.feature-strip .feat{border-right;}.feat .num{font-size:11px;color(--ink-soft);letter-spacing:0.08em;}.feat h4{font-family:'Space Grotesk', sans-serif;font-size:14.5px;font-weight:600;margin:10px 0 8px;text-transform;letter-spacing:0.01em;}.feat p{font-size:13.5px;color(--ink-soft);max-width:230px;}
+
+/* ---------- SECTION generic ---------- */section{padding:96px 0;}.section-head{display;grid-template-columns:1fr 1fr;gap:40px;align-items;margin-bottom:56px;}.section-head h2{font-size(30px,3.6vw,44px);}.section-head p{color(--ink-soft); font-size:15px; max-width:420px;}
+
+/* ---------- PROCESS / STATS ---------- */.process{background(--paper-2); border-radius(--radius-lg);}.process-inner{display;grid-template-columns:1fr 1fr;gap:60px;padding:64px;}.stat-grid{display;grid-template-columns:1fr 1fr;gap:1px;background(--line);border:1px solid var(--line);border-radius(--radius-md);overflow;margin-top:28px;}.stat{background(--paper-2);padding:26px 22px;}.stat .pct{font-family:'Fraunces', serif;font-size:38px;font-weight:600;}.stat .label{font-size:12.5px;color(--ink-soft);margin-top:4px;}.steps{display; flex-direction;}.step{padding:22px 0;border-top:1px solid var(--line);display;gap:20px;align-items;}.step{border-bottom:1px solid var(--line);}.step .idx{font-family:'Fraunces', serif;font-style;color(--moss-deep);font-size:15px;width:34px;flex-shrink:0;}.step h4{font-size:16px; font-weight:600; margin-bottom:4px; font-family:'Space Grotesk';}.step p{font-size:13.5px; color(--ink-soft); max-width:400px;}
+
+/* ---------- ABOUT ---------- */.about{display;grid-template-columns:1fr 1.15fr;gap:60px;align-items;}.about blockquote{font-family:'Fraunces', serif;font-size:15.5px;font-style;color(--ink-soft);border-left:2px solid var(--moss);padding-left:18px;margin-top:24px;max-width:360px;}.about .about-copy p{font-size:15.5px;color(--ink-soft);margin-bottom:16px;max-width:520px;}.about .about-copy strong{color(--ink); font-weight:600;}
+
+/* ---------- PORTFOLIO ---------- */.portfolio-grid{display;grid-template-columns(2, 1fr);gap:28px;}.proj-card{position;border-radius(--radius-md);overflow;aspect-ratio:4/3.1;display;align-items;padding:26px;isolation;cursor;}.proj-card::before{content:'';position; inset:0;z-index:-1;transition .6s var(--ease);}.proj-card:hover::before{transform(1.06);}.proj-card.c1::before{background(150deg,#3F4F3B,#1c2314);}.proj-card.c2::before{background(150deg,#8b7f63,#3a3324);}.proj-card.c3::before{background(150deg,#5b6a45,#242c19);}.proj-card.c4::before{background(150deg,#c9c2b0,#7a7360);}.proj-card .tag{position; top:20px; left:20px;font-size:11px; letter-spacing:0.1em; text-transform;color(243,240,232,0.85);background(22,21,15,0.28);padding:6px 12px;border-radius:999px;backdrop-filter(4px);}.proj-card.c4 .tag{color(--ink); background(22,21,15,0.1);}.proj-card .info{color(--paper);}.proj-card.c4 .info{color(--ink);}.proj-card .info h3{font-size:23px; font-weight:600; font-family:'Fraunces';}.proj-card .info p{font-size:12.5px; opacity:0.8; margin-top:4px;}.proj-card .plus{position; top:18px; right:18px;width:38px; height:38px;border-radius:50%;background(243,240,232,0.16);color(--paper);display; align-items; justify-content;font-size:16px;transition .35s var(--ease), background .35s var(--ease);}.proj-card.c4 .plus{background(22,21,15,0.08); color(--ink);}.proj-card .plus{transform(45deg); background(243,240,232,0.28);}
+
+.note-swap{margin-top:20px;font-size:12.5px;color(--ink-soft);display;align-items;gap:8px;}
+
+/* ---------- CONTACT ---------- */.contact{background(--ink);color(--paper);border-radius(--radius-lg);padding:80px 64px;position;overflow;}.contact::before{content:'';position;width:520px; height:520px;border-radius:50%;background(circle, rgba(90,110,60,0.35), transparent 70%);top:-220px; right:-160px;}.contact-grid{display;grid-template-columns:1.1fr 0.9fr;gap:50px;position;z-index:1;}.contact h2{font-size(32px,4vw,50px);color(--paper);}.contact .lead{color(243,240,232,0.65);font-size:15px;max-width:380px;margin-top:18px;}.contact-links{display;flex-direction;gap:14px;margin-top:34px;}.contact-link{display;align-items;justify-content;padding:20px 24px;border:1px solid rgba(243,240,232,0.18);border-radius:14px;transition .3s var(--ease), border-color .3s var(--ease);}.contact-link{background(243,240,232,0.06); border-color(243,240,232,0.4);}.contact-link .cl-label{font-size:11px;letter-spacing:0.1em;text-transform;color(243,240,232,0.5);display;margin-bottom:6px;}.contact-link .cl-value{font-family:'Fraunces', serif;font-size:19px;}.contact-link .cl-icon{width:38px; height:38px;border-radius:50%;border:1px solid rgba(243,240,232,0.25);display; align-items; justify-content;font-size:14px;flex-shrink:0;}.contact-availability{margin-top:38px;display;align-items;gap:10px;font-size:13px;color(243,240,232,0.7);}.contact-availability span{width:8px; height:8px; border-radius:50%;background:#8fae6c;display;animation 2s ease-in-out infinite;}
+
+footer{padding:40px 0 60px;display;justify-content;align-items;font-size:12.5px;color(--ink-soft);}
+
+/* reveal animation */.reveal{opacity:0;transform(24px);transition .8s var(--ease), transform .8s var(--ease);}.reveal.in{opacity:1; transform(0);}
+
+/* ---------- RESPONSIVE ---------- */@media (max-width:920px){.hero-grid{grid-template-columns:1fr; gap:40px;}.hero-visual{order:-1;}.portrait-frame{width(70%, 300px); margin:0 auto;}.feature-strip{grid-template-columns(2,1fr);}.feature-strip .feat(2){border-right;}.feature-strip .feat{padding-top:20px; margin-top:20px; border-top:1px solid var(--line);}.feature-strip .feat(1),.feature-strip .feat(2){border-top; margin-top:0;}.section-head{grid-template-columns:1fr;}.process-inner{grid-template-columns:1fr; padding:40px 28px;}.about{grid-template-columns:1fr;}.portfolio-grid{grid-template-columns:1fr;}.contact{padding:50px 28px;}.contact-grid{grid-template-columns:1fr;}nav.links{display;}}@media (max-width:560px){.wrap{padding:0 20px;}.nav{padding:16px 20px;}.feature-strip{grid-template-columns:1fr;}.feature-strip .feat{border-right; border-top:1px solid var(--line); padding-top:20px; margin-top:20px;}.feature-strip .feat{border-top; margin-top:0;}.stat-grid{grid-template-columns:1fr;}section{padding:64px 0;}}</style>
+
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">
+      <span class="mark">EO</span>
+      Emmanuel
+    </a>
+    <nav class="links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Get in touch <span class="arrow">↗</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Emmanuel Obaloluwa</span>
+        <h1>Website, <em>UI/UX</em><br>& Brand<br>Designer</h1>
+        <p class="lead">I turn ideas into thoughtful websites and brand systems — designing interfaces and identities that are easy to use, easy to remember, and built to earn results.</p>
+        <a class="btn" href="#contact">Start a project <span class="arrow">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <div class="badge-orbit">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <path id="circlePath" d="M 100,100 m -85,0 a 85,85 0 1,1 170,0 a 85,85 0 1,1 -170,0"/>
+              </defs>
+              <text font-size="9.2" fill="#F3F0E8" letter-spacing="2.5" font-family="Space Grotesk, sans-serif">
+                <textPath href="#circlePath">
+                  AVAILABLE FOR WORK &#8226; OPEN TO PROJECTS &#8226; BASED IN NIGERIA &#8226;
+                </textPath>
+              </text>
+            </svg>
+          </div>
+          <div class="grain"></div>
+          <span class="initials">EO</span>
+          <div class="badge-dot"><span></span></div>
+        </div>
+      </div>
+    </div>
+
+<div class="wrap feature-strip reveal">
+  <div class="feat">
+    <div class="num">01</div>
+    <h4>User-Centered Design</h4>
+    <p>Intuitive, engaging experiences shaped around how people actually behave.</p>
+  </div>
+  <div class="feat">
+    <div class="num">02</div>
+    <h4>Brand Identity</h4>
+    <p>Visual systems and storytelling that make a brand memorable.</p>
+  </div>
+  <div class="feat">
+    <div class="num">03</div>
+    <h4>Website Design</h4>
+    <p>Responsive, modern sites built to look sharp on every screen.</p>
+  </div>
+  <div class="feat">
+    <div class="num">04</div>
+    <h4>Seamless Handoff</h4>
+    <p>Clean, developer-ready files that move smoothly into build.</p>
+  </div>
+</div>
+
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="process reveal">
+        <div class="process-inner">
+          <div>
+            <span class="eyebrow">Approach</span>
+            <h2 style="margin-top:16px; font-size:clamp(26px,3vw,34px);">Crafting intuitive & impactful designs</h2>
+            <p style="color:var(--ink-soft); font-size:14.5px; margin-top:14px; max-width:380px;">I blend creativity and strategy to design interfaces and brand identities that feel effortless — from research to visual storytelling.</p>
+            <div class="stat-grid">
+              <div class="stat"><div class="pct">98%</div><div class="label">Client satisfaction</div></div>
+              <div class="stat"><div class="pct">85%</div><div class="label">Projects on-brand, first pass</div></div>
+              <div class="stat"><div class="pct">92%</div><div class="label">Repeat & referral work</div></div>
+              <div class="stat"><div class="pct">37+</div><div class="label">Brands & products shipped</div></div>
+            </div>
+          </div>
+          <div class="steps">
+            <div class="step"><span class="idx">i.</span><div><h4>Discover & Research</h4><p>Understanding your users, market, and brand goals to build a strong foundation.</p></div></div>
+            <div class="step"><span class="idx">ii.</span><div><h4>Design & Prototype</h4><p>Crafting intuitive interfaces and visual identities through wireframes and mockups.</p></div></div>
+            <div class="step"><span class="idx">iii.</span><div><h4>Refine & Deliver</h4><p>Testing, revising, and finalizing a design for a seamless, polished experience.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="reveal">
+        <span class="eyebrow">About</span>
+        <h2 style="margin-top:16px;">Crafting meaningful brands & intuitive experiences</h2>
+        <blockquote>"Let's collaborate and make something extraordinary."</blockquote>
+      </div>
+      <div class="about-copy reveal">
+        <p>Hey, I'm <strong>Emmanuel</strong> — a website, UI/UX and brand designer passionate about creating visuals that are compelling and user-friendly across every screen.</p>
+        <p>With a keen eye for aesthetics and a deep understanding of user behavior, I design brands and interfaces that don't just look great but resonate with audiences and perform.</p>
+        <p>Whether it's building a brand identity from the ground up or refining a digital product for seamless functionality, I blend strategy, creativity, and craft to bring ideas to life.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Selected work</span>
+          <h2 style="margin-top:16px;">Portfolio</h2>
+        </div>
+        <p>Explore a few recent website and brand design projects, and the thinking that shaped each one.</p>
+      </div>
+
+  <div class="portfolio-grid reveal">
+    <div class="proj-card c1">
+      <span class="tag">Web Design</span>
+      <span class="plus">+</span>
+      <div class="info"><h3>Project One</h3><p>Add your project name & description</p></div>
+    </div>
+    <div class="proj-card c2">
+      <span class="tag">Brand Identity</span>
+      <span class="plus">+</span>
+      <div class="info"><h3>Project Two</h3><p>Add your project name & description</p></div>
+    </div>
+    <div class="proj-card c3">
+      <span class="tag">UI/UX</span>
+      <span class="plus">+</span>
+      <div class="info"><h3>Project Three</h3><p>Add your project name & description</p></div>
+    </div>
+    <div class="proj-card c4">
+      <span class="tag">Product Design</span>
+      <span class="plus">+</span>
+      <div class="info"><h3>Project Four</h3><p>Add your project name & description</p></div>
+    </div>
+  </div>
+  <p class="note-swap">Swap in your own project images — see the comment near <code>.proj-card::before</code> in the CSS.</p>
+</div>
+
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow" style="color:#a9c98a;">Let's work together</span>
+            <h2 style="margin-top:16px;">Got an idea? Let's design something extraordinary.</h2>
+            <p class="lead">Reach out and tell me a bit about your project — I usually reply within a day.</p>
+            <div class="contact-availability"><span></span> Currently available for new projects</div>
+          </div>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:immaoged55@gmail.com">
+              <div><span class="cl-label">Email</span><span class="cl-value">immaoged55@gmail.com</span></div>
+              <span class="cl-icon">↗</span>
+            </a>
+            <a class="contact-link" href="https://wa.me/2349011880127" target="_blank" rel="noopener">
+              <div><span class="cl-label">WhatsApp</span><span class="cl-value">+234 901 188 0127</span></div>
+              <span class="cl-icon">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <span>© 2026 Emmanuel Obaloluwa</span>
+    <span>Website, UI/UX & Brand Designer</span>
+  </footer>
+</main>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
